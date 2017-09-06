@@ -1,1 +1,15 @@
-Machine learning Cogniota
+== Machine learning Cogniota
+
+This version of ML for Cogniota will be based on the rich Tensorflow infrastructure.
+We are going to use Tensorflow components for the following tasks:
+
+1. Model creation and training.
+2. Model deployment.
+3. Server clusterization. 
+
+We use the following tools:
+
+Tensorflow for creation/training models
+Docker for containerization.
+Tensorflow serving for distribution and storing models.
+Kubernets for deployment and clusters.  
