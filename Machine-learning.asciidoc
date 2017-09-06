@@ -9,7 +9,7 @@ We are going to use Tensorflow components for the following tasks:
 
 We use the following tools:
 
-Tensorflow for creation/training models
-Docker for containerization.
-Tensorflow serving for distribution and storing models.
-Kubernets for deployment and clusters.  
+* Tensorflow for creation/training models
+* Docker for containerization.
+* Tensorflow serving for distribution and storing models.
+* Kubernets for deployment and clusters.  
